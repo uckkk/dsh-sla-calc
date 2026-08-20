@@ -1,0 +1,3 @@
+- insert:
+    - id: sla-calc
+      name: 'dsh-sla-calc'
